@@ -1,0 +1,26 @@
+{
+  "last_id": 3,
+  "messages": [
+    {
+      "id": 1,
+      "owner": "@Boyzz444",
+      "message": "Bannir Sange",
+      "time": "14/1/2026, 14.25.45 WITA",
+      "sent": true
+    },
+    {
+      "id": 2,
+      "owner": "@otapengenkawin",
+      "message": "Sebentar VPS mau ganti dulu ya 😊\\nJadi Apk Sc Bakal Ada kendala Sebentar sampai nanti malam ataupun Besok Terimakasih 😁",
+      "time": "14/1/2026, 14.36.50 WITA",
+      "sent": false
+    },
+    {
+      "id": 3,
+      "owner": "@OwnerName",
+      "message": "Update baru sudah ready! Gunakan command /update untuk mendapatkan fitur terbaru.",
+      "time": "15/1/2026, 10.15.30 WITA",
+      "sent": false
+    }
+  ]
+}
